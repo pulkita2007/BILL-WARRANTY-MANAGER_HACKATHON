@@ -1,70 +1,71 @@
-# Getting Started with Create React App
+# Bill & Warranty Manager
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack web application designed to digitally store bills and warranty details in one place.  
+Most people still rely on physical files for bills and warranty cards, which get misplaced or fade over time.  
+This project solves that by providing a simple and organized platform to upload bills, manage warranty details, and track expiry dates.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+### 👤 User Features
+- Add new bills and warranty details
+- View all uploaded bills/warranties in a clean dashboard
+- Track upcoming warranty expiries
+- Edit or delete saved warranty records
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 🛡 Admin Features
+- Dashboard showing:
+  - Total registered users
+  - Total bills uploaded
+  - Total warranties stored
+- Manage platform overview and user activity
+- Role-based access control (user/admin)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🧩 Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Frontend
+- React.js  
+- Bootstrap / CSS  
+- Axios for API communication
 
-### `npm run build`
+### Backend
+- Node.js  
+- Express.js  
+- JWT Authentication  
+- Role-based routing
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Database
+- MongoDB (Mongoose)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Installation & setup 
+### 1. clone the repository 
+### 2. install backend dependencies
+### 3. install frontend dependencies
+### 4. create a `.env` file in backend
+### 5. start backend
+### 6. start frontend
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🎯 Why This Project?
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Managing physical bills and warranty cards is messy and inefficient.  
+This project provides a digital, safe, and easy solution with dashboards for both users and admins — simple to use and easy to expand.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📌 Future Improvements
+- Email/SMS reminders for warranty expiry  
+- Cloud storage for bill images  
+- Advanced analytics for admin  
+- Multi-user family accounts  
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## ❤ Acknowledgements
+Built as part of a hackathon project to practice full-stack development and real-world problem solving.
